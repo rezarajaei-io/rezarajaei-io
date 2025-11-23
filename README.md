@@ -2,9 +2,7 @@
 
 <br/>
 
-I'm a passionate Senior Software Engineer with a strong background in backend development using .Net and ASP.NET Core. I'm currently expanding my full-stack capabilities with Angular-Blazor and diving deep into application security concepts. 
-
-My goal for the next two years is to relocate to Germany and contribute to innovative tech projects.
+I'm a passionate Software Engineer with a strong background in backend development using .Net and ASP.NET Core. I'm currently expanding my full-stack capabilities with Angular-Blazor and diving deep into application security concepts. 
 
 - 🔭 I’m currently building **[DefenSys](https://github.com/rezarajaei-io/DefenSys)**, a modular security orchestration platform.
 - 🌱 I’m currently learning everything about **Clean Architecture** and **advanced security patterns**.
